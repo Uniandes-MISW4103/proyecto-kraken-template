@@ -95,6 +95,9 @@ Los reportes quedan en `reports/` y los archivos de trabajo de Kraken en `.krake
   las agrega a las de `properties.json`, donde van los demás valores que necesiten. Si un nombre está
   en los dos, se usa el del `.env`. Fuera de un repositorio del proyecto (sin `.env`) se usan los
   valores por defecto de `abp.cjs`.
+  Las llaves propias del equipo (por ejemplo, `DIN_KEY` y `ALE_SEED`, de la generación de datos) van
+  en `.env.secrets`, en la raíz del repositorio: no se versiona, y `abp.cjs` lo carga en las
+  variables de entorno si existe.
 - **`mobile.json`**: ruta, paquete y actividad del APK para usuarios `@mobile`. Con `"type":
   "multiple"` se puede definir un APK por usuario.
 - **Pasos**: Kraken ya trae pasos genéricos (navegar, esperar, enviar y esperar señales, entre
