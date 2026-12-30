@@ -14,8 +14,8 @@
  *    applied in the launcher and in every user's process, where this file is preloaded.
  *
  * 3. The settings of the application under test are properties too. Every ABP_* variable of the
- *    repository's .env (see abp.cjs) can be used in features like the values of properties.json
- *    ("<ABP_ADMIN_EMAIL>"); if a name is in both, the .env value is used.
+ *    repository's .env and .env.sesion (see abp.cjs) can be used in features like the values of
+ *    properties.json ("<ABP_ADMIN_EMAIL>"); if a name is in both, the value of those files is used.
  *
  * 4. Every feature runs, and each one finishes only when its reports are written. kraken-node exits
  *    as soon as a user's process fails, so the features after a failed scenario never ran. And it
